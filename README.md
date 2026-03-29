@@ -1,4 +1,4 @@
-# KDFuse
+# UIKDF
 This is official Pytorch implementation of "A Unified Framework: Knowledge Distillation Based Scene Enhancement and Color Preservation for Infrared and low-light Image Fusion".  
 
 
